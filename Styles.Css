@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ),
+    url("imagen english.jpeg");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* Encabezado / Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+.logo {
+    color: #2ecc71; /* Verde brillante */
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 35px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #2ecc71;
+}
+
+/* Sección principal (Hero) */
+.hero {
+    text-align: center;
+    margin-top: 50px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero h1 {
+    color: #2ecc71;
+    font-size: 68px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Sombra para que resalte en el fondo */
+}
+
+.hero p {
+    font-size: 20px;
+    color: #e0e0e0;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    line-height: 1.5;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6); /* Sombra para mejor lectura */
+}
+
+/* Botón Descubre más */
+.btn-descubre {
+    background-color: #00c853;
+    color: #ffffff;
+    padding: 16px 48px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn-descubre:hover {
+    background-color: #009624;
+    transform: translateY(-2px);
+}
+
+/* Contenedor de las tarjetas */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+    padding: 0 20px;
+    width: 100%;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+/* Estilo de las tarjetas */
+.card {
+    background-color: rgba(127, 140, 141, 0.85); /* Gris semitransparente para que se vea el fondo */
+    padding: 35px 30px;
+    border-radius: 20px;
+    width: 340px;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: rgba(149, 165, 166, 0.9);
+}
+
+.card-header-title {
+    display: flex;
+    align-items: center;
+    color: #a3e4d7; /* Verde claro para el título de las tarjetas */
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-header-title span {
+    margin-right: 12px;
+    font-size: 24px;
+}
+
+.card-body {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+}
